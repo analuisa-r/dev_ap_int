@@ -7,6 +7,14 @@ Plataforma web de informação e apoio a mulheres em Recife-PE. Reúne serviços
 
 Projeto acadêmico da disciplina Desenvolvimento de Aplicações para Internet — UNINASSAU Olinda, 2026.2.
 
+## Acesse o projeto
+
+O VIVA está disponível online e pode ser acessado pelo computador, tablet ou celular, sem necessidade de instalação.
+
+**Site publicado:** [VIVA — Cidade que Protege](https://viva-production-4804a1b4.up.railway.app)
+
+**Hospedagem:** Railway.
+
 ## Funcionalidades
 
 | Área | Descrição |
