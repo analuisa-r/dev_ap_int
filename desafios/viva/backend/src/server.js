@@ -1,10 +1,12 @@
 // VIVA — servidor (Express)
+const rotasServicos = require("./routes/servicos");
+const rotasChatbot = require("./routes/chatbot");
 const path = require("node:path");
 const express = require("express");
 const helmet = require("helmet");
 const { rateLimit } = require("express-rate-limit");
 const rotasRegistros = require("./routes/registros");
-const rotasServicos = require("./routes/servicos");
+
 
 const app = express();
 
@@ -75,6 +77,7 @@ const limiteCriacao = rateLimit({
 app.post("/api/registros", limiteCriacao);
 app.use("/api/registros", limiteRegistros, rotasRegistros);
 app.use("/api/servicos", rotasServicos);
+app.use("/api/chatbot", rotasChatbot);
 app.use(express.static(PASTA_FRONTEND));
 
 // Qualquer rota de API que não exista

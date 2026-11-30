@@ -13,6 +13,22 @@ CREATE TABLE IF NOT EXISTS registros (
   criado_em     TEXT    NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now'))
 ) STRICT;
 
+-- Cadastro de serviços de apoio com fonte oficial e data de verificação.
+CREATE TABLE IF NOT EXISTS servicos (
+  id            INTEGER PRIMARY KEY AUTOINCREMENT,
+  nome          TEXT NOT NULL UNIQUE,
+  categoria     TEXT NOT NULL,
+  bairro        TEXT,
+  endereco      TEXT,
+  telefone      TEXT,
+  whatsapp      TEXT,
+  horario       TEXT,
+  descricao     TEXT NOT NULL,
+  abrangencia   TEXT,
+  fonte_url     TEXT,
+  verificado_em TEXT,
+  ativo         INTEGER NOT NULL DEFAULT 1 CHECK (ativo IN (0, 1))
+) STRICT;
 
 -- Tabela de serviços de apoio
 
