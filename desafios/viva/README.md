@@ -103,3 +103,19 @@ Como melhoria futura, prevê-se a implementação de um Mapa de Atenção Urbana
 Imagens e ilustrações geradas com ferramentas de inteligência artificial.
 
 Fontes Manrope e Inter, distribuídas sob a SIL Open Font License.
+
+## Heurísticas de Nielsen
+
+O projeto VIVA — Cidade que Protege aplica três heurísticas de Nielsen para melhorar a experiência do usuário.
+
+### 1. Visibilidade do status do sistema
+
+Aplicada nas etapas do formulário de registro, nas mensagens de confirmação e no acompanhamento dos registros por meio do número de protocolo.
+
+### 2. Consistência e padrões
+
+Aplicada na padronização das cores, tipografia, botões, ícones e menus de navegação em todas as páginas da plataforma.
+
+### 3. Prevenção de erros
+
+Aplicada na validação dos campos obrigatórios, nas mensagens de orientação e na etapa de revisão das informações antes da confirmação do registro.
